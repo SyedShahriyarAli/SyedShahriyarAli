@@ -10,7 +10,7 @@ export const articles: Article[] = [
     title: "Beyond RAG: Building an Intelligent Shipment Query System with Tool Calling",
     date: "Dec 2025",
     excerpt:
-      "How tool calling goes beyond retrieval-augmented generation for structured shipment and logistics queries.",
+      "I built a shipment query system on Llama 3.1 via Ollama, hit the limits of RAG, and moved to tool calling.",
     href: "https://medium.com/@shahriyarali08/beyond-rag-building-an-intelligent-shipment-query-system-with-tool-calling-e111a23ffa9d",
   },
   {
