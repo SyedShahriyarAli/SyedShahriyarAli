@@ -1,0 +1,6 @@
+# Files that must not be uploaded to Vercel.
+# Vercel builds from source, so local build output is noise.
+dist/
+.astro/
+# IIS-only MIME map; served at /web.config on Vercel for no reason.
+public/web.config
